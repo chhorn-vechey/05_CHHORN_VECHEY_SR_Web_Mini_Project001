@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodieLand</title>
+    <link rel="stylesheet" href="./output.css" />
+</head>
+
+<body class="bg-[#F8F8F8] Inter text-gray-900 antialiased">
+    <header class="bg-white border-b border-gray-100 z-50">
+        <nav class="max-w-[1440px] mx-auto px-6 xl:px-20 py-7 flex items-center justify-between">
+            <a href="#" class="font-display text-2xl font-black tracking-wider font-lobster">
+                Foodieland<span class="text-red-500">.</span>
+            </a>
+
+            <ul class="hidden md:flex items-center gap-10 font-semibold text-sm text-gray-700">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipe-details.html">Recipes</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#">About us</a></li>
+            </ul>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-gray-500">
+                    <img src="./assets/icons/001-facebook.svg" alt="" />
+                </a>
+                <a href="#" class="text-gray-500">
+                    <img src="./assets/icons/003-twitter.svg" alt="" />
+                </a>
+                <a href="#" class="text-gray-500">
+                    <img src="./assets/icons/004-instagram.svg" alt="" />
+                </a>
+            </div>
+
+            <button class="md:hidden p-2 rounded-xl bg-gray-100">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="max-w-[1440px] h-full mx-auto px-6 xl:px-20 mt-12">
+            <div
+                class="bg-[#E7FAFE] rounded-[3rem] overflow-hidden flex flex-col lg:flex-row min-h-[640px] shadow-lg relative">
+                <div class="absolute top-15 left-6 z-10 w-36 h-36 translate-x-138">
+                    <img src="./assets/images/Badge.svg" alt="" />
+                </div>
+
+                <div class="lg:w-[620px] p-10 lg:p-20 flex flex-col justify-center">
+                    <div
+                        class="inline-flex items-center gap-2 bg-white px-5 py-2.5 rounded-full w-fit mb-15 shadow-sm text-sm font-bold text-gray-800 -translate-y-3">
+                        <img src="./assets/images/image14.svg" alt="" /> Hot Recipes
+                    </div>
+
+                    <h1
+                        class="font-display text-5xl lg:text-[3.5rem] font-black leading-[1.1] mb-7 text-gray-900 -translate-y-8">
+                        Spicy delicious <br />chicken wings
+                    </h1>
+
+                    <p class="text-gray-500 text-[0.9rem] leading-relaxed max-w-md mb-7 -translate-y-8">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                        eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad
+                        minim.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 mb-10 -translate-y-8">
+                        <span
+                            class="bg-white/60 px-2 pl-4 py-2 rounded-full w-[139px] h-[40px] text-sm font-semibold text-gray-700 flex items-center gap-2">
+                            <img src="./assets/icons/Timer.svg" class="w-5 h-5 fs-[14px]" alt="" />
+                            30 Minutes
+                        </span>
+                        <span
+                            class="bg-white/60 px-2 pl-5 py-2 rounded-full w-[139px] h-[40px] text-sm font-semibold text-gray-700 flex items-center gap-2">
+                            <img src="./assets/icons/ForkKnife.svg" class="w-5 h-5 fs-[14px]" alt="" />
+                            Chicken
+                        </span>
+                    </div>
+
+                    <div class="flex items-center justify-between max-w-[22rem] translate-y-5">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-11 h-11 rounded-full bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center text-white font-black text-sm shrink-0">
+                                <img src="./assets/images/Ellipse2.svg" alt="" />
+                            </div>
+                            <div>
+                                <p class="font-bold text-sm text-gray-900 leading-none mb-1">
+                                    John Smith
+                                </p>
+                                <p class="text-xs text-gray-400">15 March 2022</p>
+                            </div>
+                        </div>
+                        <button
+                            class="w-[200px] h-[60px] flex items-center translate-x-28 justify-content-center gap-2 bg-black text-white text-sm font-bold px-10 py-3 rounded-2xl cursor-pointer">
+                            <span>View Recipes</span>
+                            <span class="w-5 h-5 text-black rounded-full flex items-center justify-center shrink-0">
+                                <img src="./assets/icons/PlayCircle.svg" class="w-[24px] h-[24px]" alt="" />
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-[660px] relative min-h-[640px] overflow-hidden">
+                    <div class="w-full h-full min-h-[640px] flex items-center justify-center">
+                        <img src="./assets/images/baked-chicken-wings-asian-style-tomatoes-sauce-plate 1.svg"
+                            class="h-full w-auto object-cover" alt="" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-[1440px] mx-auto px-6 xl:px-20 py-20 mt-12">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="font-display text-3xl font-black text-gray-900">
+                    Categories
+                </h2>
+                <button
+                    class="bg-[#E7FAFE] text-gray-800 font-semibold text-sm px-6 py-3 rounded-2xl">
+                    View All Categories
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-9">
+                <div class="w-[180px] h-[202px] bg-green-linear rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image25.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Breakfast
+                    </p>
+                </div>
+
+                <div class="w-[180px] h-[202px] bg-green-linear2 rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image20.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Vegan
+                    </p>
+                </div>
+
+                <div class="w-[180px] h-[202px] bg-green-linear3 rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image21.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Meat
+                    </p>
+                </div>
+
+                <div class="w-[180px] h-[202px] bg-green-linear4 rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image22.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Dessert
+                    </p>
+                </div>
+
+                <div class="w-[180px] h-[202px] bg-green-linear5 rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image23.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Lunch
+                    </p>
+                </div>
+
+                <div class="w-[180px] h-[202px] bg-green-linear6 rounded-3xl p-6 text-center cursor-pointer relative">
+                    <div class="text-5xl mb-4">
+                        <img src="./assets/images/image24.svg" alt=""
+                            class="w-[100px] h-[100px] top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-[100px] absolute backdrop-blur-xl" />
+                    </div>
+                    <p class="font-semibold text-[18px] text-gray-800 translate-y-[100px]">
+                        Chocolate
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pt-20 pb-10">
+            <div class="max-w-[1440px] mx-auto px-6 xl:px-20">
+                <div class="text-center">
+                    <h2 class="font-display text-[48px] font-black text-gray-900 mb-5">
+                        Simple and tasty recipes
+                    </h2>
+                    <p class="text-gray-400 text-sm mx-auto leading-relaxed w-[706px]">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                        eiusmod tempor incididunt ut <br>labore et dolore magna aliqua enim ad
+                        minim.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-[1440px] mx-auto xl:px-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto py-6 font-Inter">
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image26.svg" alt="Cheeseburger"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/Heart.svg" alt="Heart Icon"
+                                class="w-[36px] -translate-x-2 -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Big and Juicy Wagyu Beef Cheeseburger
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Snack</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image27.svg" alt="Salmon"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/White_Heart.svg" alt="Heart Icon"
+                                class="w-[24px] -translate-x-[2px] -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Fresh Lime Roasted Salmon with Ginger Sauce
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Fish</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image28.svg" alt="Pancake"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/White_Heart.svg" alt="Heart Icon"
+                                class="w-[24px] -translate-x-[2px] -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Strawberry Oatmeal Pancake with Honey Syrup
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Breakfast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image29.svg" alt="Salad"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/Heart.svg" alt="Heart Icon"
+                                class="w-[36px] -translate-x-2 -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Fresh and Healthy Mixed Mayonnaise Salad
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Healthy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image30.svg" alt="Meatballs"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/White_Heart.svg" alt="Heart Icon"
+                                class="w-[24px] -translate-x-[2px] -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Chicken Meatballs with Cream Cheese
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Meat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-[#2D4A41] p-8 flex flex-col items-center justify-center text-center relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-[conic-gradient(from_0deg_at_50%_50%,_rgba(255,255,255,0.05)_0deg,_transparent_15deg,_rgba(255,255,255,0.05)_30deg,_transparent_45deg,_rgba(255,255,255,0.05)_60deg,_transparent_75deg,_rgba(255,255,255,0.05)_90deg,_transparent_105deg,_rgba(255,255,255,0.05)_120deg,_transparent_135deg,_rgba(255,255,255,0.05)_150deg,_transparent_165deg,_rgba(255,255,255,0.05)_180deg,_transparent_195deg,_rgba(255,255,255,0.05)_210deg,_transparent_225deg,_rgba(255,255,255,0.05)_240deg,_transparent_255deg,_rgba(255,255,255,0.05)_270deg,_transparent_285deg,_rgba(255,255,255,0.05)_300deg,_transparent_315deg,_rgba(255,255,255,0.05)_330deg,_transparent_345deg,_rgba(255,255,255,0.05)_360deg)]">
+                    </div>
+
+                    <h3 class="text-white text-[1.4rem] font-lobster italic mb-6 z-10 leading-tight">
+                        Don't forget to eat<br />healthy food
+                    </h3>
+
+                    <img src="./assets/images/image31.svg" alt="Healthy Plate" class="w-70 h-70 object-cover z-10" />
+
+                    <p class="text-white/80 text-sm z-10 font-medium tracking-wide">
+                        www.foodieland.com
+                    </p>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image32.svg" alt="Fruity Pancake"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/Heart.svg" alt="Heart Icon"
+                                class="w-[36px] -translate-x-2 -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            Fruity Pancake with Orange & Blueberry
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Sweet</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image33svg.svg" alt="Chicken and Rice"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/White_Heart.svg" alt="Heart Icon"
+                                class="w-[24px] -translate-x-[2px] -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            The Best Easy One Pot Chicken and Rice
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Snack</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-linearall rounded-[2rem] p-4 flex flex-col">
+                    <div class="relative">
+                        <img src="./assets/images/image34.svg" alt="Bacon Pasta"
+                            class="w-full aspect-[4/3] object-cover rounded-[1.5rem]" />
+                        <button class="absolute top-4 right-4 bg-white p-2.5 rounded-full w-[40px] h-[40px]">
+                            <img src="./assets/icons/White_Heart.svg" alt="Heart Icon"
+                                class="w-[24px] -translate-x-[2px] -translate-y-[2px] max-w-none fill-current" />
+                        </button>
+                    </div>
+                    <div class="mt-4 px-2 flex-grow flex flex-col">
+                        <h3 class="text-lg font-bold text-gray-900 leading-snug mb-4 line-clamp-2">
+                            The Creamiest Creamy Chicken and Bacon Pasta
+                        </h3>
+                        <div class="flex items-center gap-6 mt-auto text-sm font-medium text-gray-600">
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/Timer.svg" alt="" />
+                                <span>30 Minutes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <img src="assets/icons/ForkKnife.svg" alt="" />
+                                <span>Noodles</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="max-w-7xl mx-auto py-20 font-Inter">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl lg:text-5xl font-bold text-black leading-tight mb-6">
+                            Everyone can be a<br class="hidden lg:block" />
+                            chef in their own kitchen
+                        </h2>
+
+                        <p class="text-gray-500 text-base leading-relaxed mb-8 max-w-md">
+                            Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do
+                            eiusmod tempor incididunt ut labore et dolore magna aliqut enim
+                            ad minim
+                        </p>
+
+                        <button
+                            class="bg-black w-[180px] h-[60px] text-white font-semibold text-sm px-10 py-4 rounded-2xl translate-y-20 cursor-pointer">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <div class="w-full lg:w-1/2 relative lg:h-[597px] flex justify-center items-end mt-12 lg:mt-0">
+                        <div class="absolute bottom-0 w-full h-[597px] bg-green-linearall rounded-[2.5rem] -z-10"></div>
+
+                        <div>
+                            <img src="./assets/images/portrait-happy-male-chef-dressed-uniform1.svg"
+                                alt="Chef with salad"
+                                class="w-[660px] h-[597px] object-contain relative z-10 drop-shadow-xl translate-y-[23px]" />
+
+                            <div class="absolute top-[10%] left-[10%] z-20">
+                                <img src="./assets/images/image36.svg"
+                                    class="w-[80px] h-[80px] lg:w-20 object-contain drop-shadow-lg rotate-[-15deg]" />
+                            </div>
+
+                            <div class="absolute top-[20%] right-[15%] z-20">
+                                <img src="./assets/images/image37.svg"
+                                    class="w-[50px] h-[50px] lg:w-16 object-contain drop-shadow-lg rotate-[15deg]" />
+                            </div>
+
+                            <div class="absolute top-[45%] -right-[5%] z-20">
+                                <img src="./assets/images/image38.svg"
+                                    class="w-[80px] h-[80px] lg:w-24 object-contain drop-shadow-lg rotate-[25deg]" />
+                            </div>
+
+                            <div class="absolute bottom-[20%] -left-[5%] z-20">
+                                <img src="./assets/images/image35.svg"
+                                    class="w-[50px] h-[50px] lg:w-14 object-contain drop-shadow-lg" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="pt-16 pb-8 py-20 Inter">
+        <div class="max-w-[1440px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 mb-12">
+                <div class="text-center md:text-left ml-20">
+                    <a href="#" class="inline-block mb-4">
+                        <h3 class="font-lobster text-[24px] font-weight-400 text-black">
+                            Foodieland<span class="text-orange-500">.</span>
+                        </h3>
+                    </a>
+                    <p class="text-gray-500 text-[15px] leading-relaxed max-w-sm">
+                        Lorem ipsum dolor sit amet, consectetuipisicing elit,
+                    </p>
+                </div>
+
+                <nav class="mt-2 mr-20">
+                    <ul class="flex flex-wrap justify-center gap-8 lg:gap-12 font-medium text-[16px] text-gray-900">
+                        <li><a href="recipe-details.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="about.html">About us</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <hr class="border-gray-300 mb-8" />
+
+            <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-6">
+                <div class="hidden md:block"></div>
+
+                <p class="text-center text-[18px] text-gray-500 md:col-start-2">
+                    © 2020 Flowbase. Powered by
+                    <a href="#" class="text-[#FF7426]">Webflow</a>
+                </p>
+
+                <div class="flex items-center justify-center md:justify-end gap-6 md:col-start-3 mr-20">
+                    <a href="#" class="text-gray-500">
+                        <img src="./assets/icons/001-facebook.svg" alt="" />
+                    </a>
+                    <a href="#" class="text-gray-500">
+                        <img src="./assets/icons/003-twitter.svg" alt="" />
+                    </a>
+                    <a href="#" class="text-gray-500">
+                        <img src="./assets/icons/004-instagram.svg" alt="" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
